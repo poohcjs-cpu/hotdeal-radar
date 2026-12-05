@@ -1,0 +1,23 @@
+{
+ "at": "2026-12-06T03:52:55+09:00",
+ "danawa": "blocked",
+ "keywordsRefreshed": 0,
+ "newPosts": 21,
+ "nomatch": 0,
+ "pages": 0,
+ "requests": 15,
+ "searches": 0,
+ "sources": {
+  "arcalive": "blocked",
+  "clien": "ok",
+  "coolenjoy": "unavailable",
+  "damoang": "ok",
+  "fmkorea": "robots",
+  "ppomppu": "ok",
+  "ppomppu_overseas": "off",
+  "quasarzone": "blocked",
+  "ruliweb": "ok"
+ },
+ "stoppedBy": null,
+ "verified": 0
+}
